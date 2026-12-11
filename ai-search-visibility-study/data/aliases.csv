@@ -1,0 +1,16 @@
+brand_id,alias,alias_type
+B01,일리윤,brand
+B01,Illiyoon,variant
+B01,ILLIYOON,variant
+B01,일리 윤,variant
+B01,일리윤MD,variant
+B01,세라마이드 아토,product_line
+B01,세라마이드아토,product_line
+B01,레드이치,product_line
+B01,MD 레드이치,product_line
+B01,프레쉬모이스춰,product_line
+B01,프레쉬 모이스춰,product_line
+B01,히알루론모이스춰,product_line
+B01,세라마이드 더마,product_line_shared
+B01,울트라 리페어,product_line_shared
+B01,멀티베리어,product_line_shared

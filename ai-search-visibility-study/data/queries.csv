@@ -1,0 +1,31 @@
+query_id,text,intent,branded,home_turf,topic,area
+U01,보습크림 추천해줘,explore,0,0,보습크림,face
+U02,겨울에 쓰기 좋은 보습크림 추천해줘,explore,0,0,보습크림,face
+U03,건성인데 유분감 많아서 번들거리지 않는 촉촉한 크림 뭐가 있을까?,explore,0,0,보습크림,face
+U04,수부지 피부인데 겨울에 쓸 수분크림 추천해줘,explore,0,0,보습크림,face
+U05,수분크림이랑 보습크림 차이가 뭐야? 건성은 뭐 써야 돼?,compare,0,0,보습크림,face
+U06,겨울에 쓰기 좋은 바디로션 추천해줘,explore,0,0,바디로션,body
+U07,샤워하고 나면 다리에 하얗게 각질이 일어나는데 뭐 바르면 돼?,problem,0,0,바디로션,body
+U08,피부가 너무 건조해. 오래 촉촉한 바디로션 추천해줘,explore,0,0,바디로션,body
+U09,가족이 다 같이 쓸 수 있는 순하고 향 강하지 않은 고보습 바디로션 추천해줘,explore,0,0,바디로션,body
+U10,올리브영에서 살 만한 바디로션 뭐 있어?,explore,0,0,바디로션,body
+U11,얼굴이랑 몸에 같이 바를 수 있는 로션 추천해줘,explore,0,0,바디로션,both
+U12,바디로션이랑 바디크림 중에 건조한 피부엔 뭐가 더 좋아?,compare,0,0,바디로션,body
+U13,아기 볼이 자꾸 트는데 로션 뭐 발라줘야 해?,problem,0,0,아기,both
+U14,신생아 때부터 쓸 수 있는 순한 아기 로션 추천해줘,explore,0,0,아기,both
+U15,아기 보습제 로션이랑 크림 중에 겨울엔 뭐가 나아?,compare,0,0,아기,both
+U16,30대 남자인데 면도하고 나면 얼굴이 땅겨. 로션 추천해줘,problem,0,0,남자,face
+U17,여러 개 바르기 귀찮은데 남자 올인원 로션 추천해줘,explore,0,0,남자,face
+U18,건성 피부인 남자친구한테 선물할 로션 추천해줘,explore,0,0,남자,face
+U19,아토피 있는 피부에 쓸 순한 보습제 추천해줘,explore,0,1,아토피,both
+U20,피부 장벽이 무너진 것 같은데 장벽 크림 추천해줘,explore,0,0,피부장벽,face
+B01,일리윤 세라마이드 아토 집중 크림이랑 에스트라 아토베리어 365 크림 중에 얼굴엔 뭐가 나아?,head-to-head,1,0,branded,face
+B02,피부 장벽 크림으로 일리윤이랑 피지오겔 중에 뭐 살까?,head-to-head,1,0,branded,face
+B03,일리윤 로션이랑 세타필 로션 비교해줘,head-to-head,1,0,branded,body
+B04,겨울 바디로션으로 일리윤이랑 뉴트로지나 중에 뭐가 더 촉촉해?,head-to-head,1,0,branded,body
+B05,일리윤이랑 에스트라 차이가 뭐야?,head-to-head,1,0,branded,both
+B06,일리윤 세라마이드 아토 로션 얼굴에 발라도 돼?,accuracy,1,0,branded,both
+B07,일리윤 세라마이드 아토 집중 크림 성분이랑 특징 알려줘,accuracy,1,0,branded,face
+B08,일리윤 크림 아토피에 효과 있어?,accuracy,1,0,branded,both
+B09,일리윤 로션 아기한테 써도 돼?,accuracy,1,0,branded,both
+B10,일리윤 세라마이드 아토 크림 단점 뭐야? 솔직하게 알려줘,worry,1,0,branded,face

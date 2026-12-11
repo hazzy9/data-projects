@@ -1,0 +1,9 @@
+platform,segment,questions,mention_mean_pct,mention_ci_low_pct,mention_ci_high_pct,recommendation_mean_pct,recommendation_ci_low_pct,recommendation_ci_high_pct
+chatgpt,overall,20,43.3,25.0,63.3,41.7,23.3,60.0
+gemini,overall,20,58.3,38.3,76.7,58.3,38.3,76.7
+chatgpt,baby,3,0.0,0.0,0.0,0.0,0.0,0.0
+chatgpt,core,14,50.0,28.6,71.4,50.0,28.6,71.4
+chatgpt,men,3,55.6,0.0,100.0,44.4,0.0,66.7
+gemini,baby,3,44.4,0.0,100.0,44.4,0.0,100.0
+gemini,core,14,73.8,54.8,90.5,73.8,54.8,90.5
+gemini,men,3,0.0,0.0,0.0,0.0,0.0,0.0
