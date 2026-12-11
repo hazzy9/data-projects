@@ -59,8 +59,8 @@ Across the 20 unbranded questions:
 
 | | ChatGPT | Gemini |
 |---|---|---|
-| Brand mentioned | 43.3% (95% CI 25.0–61.7) | 58.3% (40.0–76.7) |
-| Brand recommended | 41.7% | 58.3% |
+| Brand mentioned | 43.3% (95% CI 25.0–63.3) | 58.3% (95% CI 38.3–76.7) |
+| Brand recommended | 41.7% (95% CI 23.3–60.0) | 58.3% (95% CI 38.3–76.7) |
 | Recommended when mentioned | 25 of 26 answers | 35 of 35 answers |
 
 ![Mention and recommendation rates by platform](figures/rates_by_platform.png)
