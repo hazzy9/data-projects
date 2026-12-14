@@ -1,4 +1,4 @@
-# Background
+## Background
 
 This code reproduces every quantitative figure in the manuscript (Figures 1–3) for the preprint(access link below) from the processed data included in this repository.
 
